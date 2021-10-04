@@ -17,6 +17,6 @@ relevant theory.
 
 ## Work Delegation
 Who did what
-Hazel Lu - Started front-end coding on week 9 for home page and login page. 
+ 
 
 
